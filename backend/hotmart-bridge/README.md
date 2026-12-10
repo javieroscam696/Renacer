@@ -74,6 +74,25 @@ https://zodiaco-cuantico-hotmart.<tu-usuario>.workers.dev/webhook/hotmart
 Y activa (marca) al menos estos eventos: compra aprobada, compra
 cancelada, reembolso, cancelacion de suscripcion.
 
+## Avisarle a Meta cuando alguien compra de verdad (opcional, recomendado)
+
+El pixel del navegador nunca se entera si alguien pagó en Hotmart, porque el
+pago ocurre fuera de nuestro sitio — solo ve que alguien *inició* el
+checkout. Este puente puede avisarle directamente a Meta (vía su API de
+Conversiones) cuando Hotmart confirma una compra real, para que los
+anuncios se optimicen hacia "quién paga", no solo "quién hace clic".
+
+1. Entra a Meta Events Manager → tu pixel → Configuración → API de
+   Conversiones → "Generar token de acceso".
+2. Pega ese token aquí:
+
+```bash
+wrangler secret put META_CAPI_ACCESS_TOKEN
+```
+
+Si no configuras esto, el puente sigue funcionando exactamente igual que
+antes — solo que no manda el evento `Purchase` a Meta.
+
 ## Conectar la app a esta URL
 
 Dame la URL que te dio `wrangler deploy` y yo actualizo
