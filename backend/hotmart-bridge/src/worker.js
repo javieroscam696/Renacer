@@ -96,7 +96,79 @@ async function handleWebhook(request, env) {
     JSON.stringify({ active, event, updatedAt: Date.now(), subscribedAt })
   );
 
+  // Evento de compra real, server-side, hacia Meta (Conversions API). Esto es
+  // lo que permite que los anuncios se optimicen hacia "quien de verdad paga"
+  // y no solo hacia "quien hace clic" (el pixel del navegador nunca se entera
+  // de la compra, porque el pago ocurre fuera de nuestro sitio, en Hotmart).
+  // Si no esta configurado META_CAPI_ACCESS_TOKEN / META_PIXEL_IDS, no hace
+  // nada (ver backend/hotmart-bridge/README.md).
+  if (PURCHASE_EVENTS.has(event)) {
+    try {
+      await sendMetaPurchaseEvent({ payload, email, event, env });
+    } catch (err) {
+      // Nunca tumbar el webhook de Hotmart por un fallo al avisarle a Meta.
+    }
+  }
+
   return new Response('OK', { status: 200 });
+}
+
+// Subconjunto de ACTIVE_EVENTS que representa una compra real (no una mera
+// reactivacion de una suscripcion ya contada antes).
+const PURCHASE_EVENTS = new Set(['PURCHASE_APPROVED', 'PURCHASE_COMPLETE']);
+
+async function sendMetaPurchaseEvent({ payload, email, event, env }) {
+  const accessToken = env.META_CAPI_ACCESS_TOKEN;
+  const pixelIds = (env.META_PIXEL_IDS || '')
+    .split(',')
+    .map((id) => id.trim())
+    .filter(Boolean);
+
+  if (!accessToken || pixelIds.length === 0) return;
+
+  const purchase = payload?.data?.purchase || {};
+  const value = typeof purchase?.price?.value === 'number' ? purchase.price.value : undefined;
+  const currency = purchase?.price?.currency_value || 'USD';
+  const transactionId = purchase?.transaction || undefined;
+
+  const hashedEmail = await sha256Hex(email);
+
+  const eventPayload = {
+    data: [
+      {
+        event_name: 'Purchase',
+        event_time: Math.floor(Date.now() / 1000),
+        event_id: transactionId, // evita contar dos veces si Hotmart reintenta el webhook
+        action_source: 'system_generated',
+        user_data: { em: [hashedEmail] },
+        custom_data: {
+          ...(value !== undefined ? { value, currency } : {}),
+          content_name: 'zodiaco_cuantico_suscripcion',
+        },
+      },
+    ],
+  };
+
+  await Promise.allSettled(
+    pixelIds.map((pixelId) =>
+      fetch(
+        `https://graph.facebook.com/v21.0/${pixelId}/events?access_token=${encodeURIComponent(accessToken)}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(eventPayload),
+        }
+      )
+    )
+  );
+}
+
+async function sha256Hex(text) {
+  const data = new TextEncoder().encode(text);
+  const hashBuffer = await crypto.subtle.digest('SHA-256', data);
+  return Array.from(new Uint8Array(hashBuffer))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('');
 }
 
 async function handleCheck(request, env) {

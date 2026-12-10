@@ -8,5 +8,17 @@ kv_namespaces = [
   { binding = "SUBS", id = "7c26a30b5cbf40dba4276481e056913e" }
 ]
 
-# El secreto HOTMART_HOTTOK NO va aqui (este archivo se sube a git).
-# Se sube aparte con: wrangler secret put HOTMART_HOTTOK
+# IDs de los Pixel de Meta (no son secretos, ya estan visibles en el HTML de
+# las apps). Se usan para mandar el evento Purchase server-side cuando
+# Hotmart confirma una compra real.
+[vars]
+META_PIXEL_IDS = "4561906844045083,2159554194985099"
+
+# Los secretos HOTMART_HOTTOK y META_CAPI_ACCESS_TOKEN NO van aqui (este
+# archivo se sube a git). Se suben aparte con:
+#   wrangler secret put HOTMART_HOTTOK
+#   wrangler secret put META_CAPI_ACCESS_TOKEN
+# META_CAPI_ACCESS_TOKEN se genera en Meta Events Manager -> tu pixel ->
+# Configuracion -> API de Conversiones -> "Generar token de acceso". Si no
+# se configura este secreto, el bridge sigue funcionando normal, solo que no
+# manda el evento Purchase a Meta.
