@@ -140,6 +140,67 @@ translúcida, cuenco de cristal) y **Horóscopo** (corona de constelaciones,
 
 ---
 
+## Variante C — imagen final (6 diosas, banner "Feliz Navidad" ya integrado)
+
+Esta es la imagen ganadora: las 6 presentes, mismo peinado plateado-blanco
+trenzado y paleta nocturna-dorada en las 6 (unifica el look de la serie),
+banner dorado "FELIZ NAVIDAD" ya integrado arriba, rueda del zodiaco
+brillando de fondo, nieve cayendo. De izquierda a derecha, por lo que
+sostiene/viste cada una:
+
+1. Túnica azul noche con estrellas, esfera armilar dorada → **Carta Astral**
+2. Túnica terciopelo vino/oscuro con bordado dorado, carta de tarot dorada
+   en la mano → **Tarot**
+3. Túnica lavanda/rosa pálido, manos abiertas en gesto de ofrecer → **Horóscopo**
+4. Túnica azul oscuro con monedas doradas cayendo de las manos → **Compatibilidad**
+5. Túnica dorada con monedas cayendo de las manos → **Abundancia**
+6. Túnica blanco-azulada translúcida y ondulante, ojos cerrados, expresión
+   serena → **Frecuencia**
+
+**Narración / texto para usar con esta imagen** (cada una con una línea
+corta en su personalidad, apoyada en lo que sostiene; cierre colectivo +
+frase de motivación — el banner ya dice "Feliz Navidad" en la imagen, así
+que la narración no necesita repetirlo, solo acompañarlo):
+
+> **Carta Astral** *(mirando la esfera armilar):* "Revisé tu año completo
+> en las estrellas. Y hay algo bueno escrito para lo que sigue."
+>
+> **Tarot** *(media sonrisa, carta en la mano):* "Esta carta no te la volteo
+> todavía... pero te prometo que el año nuevo trae una sorpresa."
+>
+> **Horóscopo** *(sonrisa amplia, manos abiertas):* "No importa tu signo:
+> los doce merecen cerrar bien este año."
+>
+> **Compatibilidad** *(dejando caer monedas, mirada cómplice):* "Y a quien
+> esté cerca de ti esta Navidad... dile lo que sientes. No esperes al
+> próximo año."
+>
+> **Abundancia** *(monedas cayendo entre sus manos, cálida):* "Este año te
+> enseñó cuánto vales, incluso en los meses difíciles. Eso también se
+> celebra."
+>
+> **Frecuencia** *(voz suave, ojos cerrados):* "Respira. Suelta el año que
+> se va. Ya hiciste suficiente."
+>
+> **Las 6, juntas:**
+> "Feliz Navidad y un Próspero Año Nuevo, de parte de las 6.
+>
+> Y si algo te queremos dejar antes de que cierre el año, es esto:
+> **no necesitas que cambie el calendario para empezar de nuevo — solo
+> necesitas decidirlo.** Eso ya lo puedes hacer hoy."
+
+**Cierre con llamada a la acción (opcional):**
+
+> "Si quieres empezar el año conociéndote mejor, te esperamos adentro de
+> Zodiaco Cuántico — siete días gratis para arrancar con claridad, no con
+> propósitos que se te olvidan en enero."
+
+**Versión en inglés (Quantum Zodiac)** — mismo orden de diosas, tono
+adaptado, frase de motivación central: *"You don't need the calendar to
+change to start over — you just need to decide to."*
+
+---
+
 ## Narración / texto para la imagen
 
 Cada diosa con una línea corta en su propia voz (tal como hablaría en su
