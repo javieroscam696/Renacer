@@ -199,6 +199,21 @@ que la narración no necesita repetirlo, solo acompañarlo):
 adaptado, frase de motivación central: *"You don't need the calendar to
 change to start over — you just need to decide to."*
 
+**Cómo lograr que cada una "hable" sin generar 6 videos con IA (barato):**
+usa la misma imagen fija, pero haz un recorte/zoom (crop) a cada diosa por
+turno —de izquierda a derecha, Carta Astral → Tarot → Horóscopo →
+Compatibilidad → Abundancia → Frecuencia— sincronizado con su línea, y
+abre/cierra con la toma amplia de las 6 para el saludo colectivo. Para que
+realmente suene como que "cada una dice algo" (y no una sola narradora
+leyendo todo), usa una **voz de texto-a-voz distinta por diosa** (ElevenLabs
+u otra herramienta con varias voces) — grave y calmada para Carta Astral,
+juguetona/enigmática para Tarot, cómica para Horóscopo, cálida y pícara
+para Compatibilidad, maternal para Abundancia, suave y lenta para
+Frecuencia— y una sexta voz (o las 6 a la vez, superpuestas muy suave) para
+la línea final en conjunto. Sin lip-sync real: el zoom + el cambio de voz
+ya vende la ilusión de que habla cada una, al costo de una sola imagen
+generada.
+
 ---
 
 ## Narración / texto para la imagen
