@@ -70,6 +70,76 @@ futura donde aparezcan, para que su cara no varíe entre generaciones.
 
 ---
 
+## Variante B — "editorial glamour" (ajustada a la imagen ya generada)
+
+Esta variante describe la imagen que ya se generó con otro prompt (estilo
+más "editorial de moda" que el gran salón del templo de la Variante A), para
+poder regenerarla o hacer variaciones manteniendo el mismo look. **Ojo:**
+solo salieron 5 figuras (falta Frecuencia y Tarot), y ninguna coincide del
+todo con la biblia de personajes de `guionista-diosas.md` — ver nota al
+final antes de usarla como referencia oficial a futuro.
+
+**Prompt para generar la imagen:**
+
+Fotografía editorial de moda, estilo glamour invernal. Fondo de pinos
+nevados cubiertos de luces cálidas doradas tipo hadas y pequeños adornos
+colgantes a ambos lados del encuadre, cielo nocturno oscuro y estrellado
+visible entre los árboles en la parte superior. Detrás de la figura
+central, una gran rueda del zodiaco circular brillando en líneas doradas
+(símbolos astrológicos dibujados en la rueda) como si fuera un halo
+luminoso detrás de su cabeza.
+
+En primer plano, una mesa redonda de cristal/hielo translúcido con
+vetas brillantes, cubierta de pequeñas gemas de cristal facetadas
+dispersas sobre la superficie. Velas blancas tipo pilar de distintas
+alturas a ambos extremos (una a la izquierda, dos a la derecha),
+encendidas, luz cálida. Sobre la mesa, un pergamino/rollo dorado
+desenrollado y extendido de borde a borde, con filigrana ornamental
+dorada en el marco y, al centro, el texto "Feliz Navidad" en caligrafía
+cursiva dorada elegante, en dos líneas.
+
+Cinco mujeres de pie en semicírculo detrás de la mesa, todas sonriendo
+cálidamente a cámara, con las manos abiertas hacia el pergamino como si
+lo estuvieran presentando:
+
+1. **Extremo izquierdo:** cabello largo rubio ondulado, tiara de perlas
+   y cristales, aretes de perla colgantes, vestido vaporoso blanco-plata
+   con mangas sueltas de tela brillante translúcida.
+2. **Segunda:** cabello largo pelirrojo ondulado, corona dorada ornamentada
+   con gemas azules engastadas, vestido rosa-champán con pedrería en el
+   torso, aretes y collar a juego.
+3. **Al centro:** cabello rubio en trenzas elaboradas, túnica dorada rica
+   con joyería dorada en capas (collares, dijes tipo moneda), gesto de
+   manos abierto y generoso hacia el pergamino.
+4. **Cuarta:** cabello largo plateado-blanco en trenzas, túnica azul noche
+   de terciopelo bordada con constelaciones y estrellas, joyería plateada
+   delicada.
+5. **Extremo derecho:** cabello largo plateado-blanco ondulado, túnica azul
+   marino de terciopelo, sosteniendo una esfera armilar dorada entre las
+   manos.
+
+Paleta dominante: dorado cálido + azul noche profundo + blanco-plata
+helado, con partículas brillantes tipo bokeh por todo el encuadre. Luz
+frontal suave tipo editorial de moda, estilo fotorrealista
+hiperdetallado, composición panorámica horizontal.
+
+**Nota — choque con la biblia de personajes:** de las 5 que aparecen, solo
+la **#3 (dorada, centro)** calza claramente con **Abundancia** y la **#5
+(esfera armilar)** con **Carta Astral**; la **#4 (azul noche con
+constelaciones)** podría pasar por **Compatibilidad**, pero las **#1 y #2**
+no corresponden a ninguna diosa descrita (ni Horóscopo ni nadie más tiene
+corona de perlas o corona con gemas azules en la biblia), y faltan
+**Frecuencia** y **Tarot** por completo. Si esta variante se adopta como
+la oficial para contenido navideño, lo más limpio es decidir una de dos
+cosas antes de reutilizarla en más piezas:
+(a) tratarla como una pieza "fuera de biblia" / solo para esta temporada,
+sin intentar que combine con el resto de la serie, o
+(b) regenerar reemplazando a las figuras #1 y #2 por **Frecuencia** (tela
+translúcida, cuenco de cristal) y **Horóscopo** (corona de constelaciones,
+índigo) para que las 6 queden representadas y alineadas con la biblia.
+
+---
+
 ## Narración / texto para la imagen
 
 Cada diosa con una línea corta en su propia voz (tal como hablaría en su
